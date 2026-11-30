@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:55",
+ "updated": "2026-11-30 16:52",
  "items": [
   {
    "title": "2024 FC24 clip \"🥶🥶🥶 #fifa #fc24 #cr7\"",
@@ -2222,7 +2222,7 @@
    "type": "Reel",
    "live": true,
    "views": null,
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "link": "https://www.instagram.com/samuelplayz360_ig/reel/DgNVRH8SsYT/",
    "kind": "short"
@@ -2488,9 +2488,93 @@
    "type": "Reel",
    "live": true,
    "views": null,
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "link": "https://www.instagram.com/samuelplayz360_ig/reel/DgUa826SMgj/",
+   "kind": "short"
+  },
+  {
+   "comments": 0,
+   "likes": 0,
+   "title": "GTA 6 PS5: Lucia got in an excavator and wrecked the yard 🚜😭 Follow f...",
+   "platform": "TikTok",
+   "date": "2026-11-30",
+   "time": "00:14",
+   "game": "GTA 6",
+   "type": "Other",
+   "live": true,
+   "views": 0,
+   "link": "https://www.tiktok.com/@sambest360/video/7713720342870494472",
+   "kind": "short"
+  },
+  {
+   "comments": 0,
+   "likes": 0,
+   "title": "GTA 6 PS5: jet ski chase at night 🌊 full throttle across the water. F...",
+   "platform": "TikTok",
+   "date": "2026-11-30",
+   "time": "00:14",
+   "game": "GTA 6",
+   "type": "Other",
+   "live": true,
+   "views": 0,
+   "link": "https://www.tiktok.com/@sambest360/video/7713720145864133896",
+   "kind": "short"
+  },
+  {
+   "comments": 0,
+   "likes": 0,
+   "title": "GTA 6 PS5: hiding underwater from the cops 🌊 they can't see me 🤫 Foll...",
+   "platform": "TikTok",
+   "date": "2026-11-30",
+   "time": "00:13",
+   "game": "GTA 6",
+   "type": "Other",
+   "live": true,
+   "views": 0,
+   "link": "https://www.tiktok.com/@sambest360/video/7713719999898209543",
+   "kind": "short"
+  },
+  {
+   "comments": 0,
+   "likes": 0,
+   "title": "GTA 6 PS5: walking into the bank masked up 🎭 Follow for more 👉 @sambe...",
+   "platform": "TikTok",
+   "date": "2026-11-29",
+   "time": "17:47",
+   "game": "GTA 6",
+   "type": "Other",
+   "live": true,
+   "views": 0,
+   "link": "https://www.tiktok.com/@sambest360/video/7713620500014058758",
+   "kind": "short"
+  },
+  {
+   "comments": 0,
+   "likes": 0,
+   "title": "GTA 6 PS5: police chase on a bus 🚔 Follow for more 👉 @sambest360 #GTA...",
+   "platform": "TikTok",
+   "date": "2026-11-29",
+   "time": "17:17",
+   "game": "GTA 6",
+   "type": "Other",
+   "live": true,
+   "views": 0,
+   "link": "https://www.tiktok.com/@sambest360/video/7713612594988240134",
+   "kind": "short"
+  },
+  {
+   "comments": 0,
+   "likes": 0,
+   "title": "GTA 6 PS5: smashed every case in the jewellery store 💎 then security ...",
+   "platform": "TikTok",
+   "date": "2026-11-29",
+   "time": "16:53",
+   "game": "GTA 6",
+   "type": "Other",
+   "live": true,
+   "views": 0,
+   "link": "https://www.tiktok.com/@sambest360/video/7713606684748287240",
    "kind": "short"
   }
  ],
@@ -2851,19 +2935,19 @@
   "YouTube": {
    "at": "2026-11-23 14:35",
    "ok": false,
-   "error": "] NesZINls-Go: Video unavailable. This content isn’t available.\nERROR: [youtube] gE59dv5oHT4: Video unavailable. This content isn’t available.\nERROR: [youtube] k0dnS2V8Xdc: Video unavailable. This con",
-   "attempted": "2026-11-29 14:55"
+   "error": "-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp",
+   "attempted": "2026-11-30 16:52"
   },
   "TikTok": {
-   "at": "2026-11-29 14:55",
+   "at": "2026-11-30 16:52",
    "ok": true
   },
   "Twitch": {
-   "at": "2026-11-29 14:55",
+   "at": "2026-11-30 16:52",
    "ok": true
   },
   "Instagram": {
-   "at": "2026-11-29 14:55",
+   "at": "2026-11-30 16:52",
    "ok": true
   }
  },
@@ -3025,6 +3109,28 @@
     "followers": null,
     "views": null,
     "likes": 291,
+    "posts": 39
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "asof": "2026-11-30 16:52",
+   "TikTok": {
+    "followers": null,
+    "views": 3236,
+    "likes": 186,
+    "posts": 48
+   },
+   "Twitch": {
+    "followers": 8,
+    "views": 85,
+    "likes": null,
+    "posts": 36
+   },
+   "Instagram": {
+    "followers": null,
+    "views": null,
+    "likes": 293,
     "posts": 39
    }
   }
