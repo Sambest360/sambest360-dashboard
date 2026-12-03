@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 00:12",
+ "updated": "2026-12-03 05:25",
  "items": [
   {
    "title": "2024 FC24 clip \"🥶🥶🥶 #fifa #fc24 #cr7\"",
@@ -373,7 +373,7 @@
    "game": "EA FC 26",
    "type": "FC26 goal compilation",
    "live": true,
-   "views": 63,
+   "views": 64,
    "likes": 5,
    "comments": 0,
    "link": "https://www.tiktok.com/@sambest360/video/7707031481377590549",
@@ -2576,6 +2576,48 @@
    "views": 0,
    "link": "https://www.tiktok.com/@sambest360/video/7713606684748287240",
    "kind": "short"
+  },
+  {
+   "comments": 0,
+   "likes": 0,
+   "title": "Shootout at the warehouse 🔫 took cover behind the truck, then cleared...",
+   "platform": "TikTok",
+   "date": "2026-12-02",
+   "time": "09:12",
+   "game": "Other",
+   "type": "Other",
+   "live": true,
+   "views": 0,
+   "link": "https://www.tiktok.com/@sambest360/video/7714600994742521109",
+   "kind": "short"
+  },
+  {
+   "comments": 0,
+   "likes": 0,
+   "title": "Clearing out a bowling alley with a shotgun in GTA 6 on PS5 💥 Follow ...",
+   "platform": "TikTok",
+   "date": "2026-12-02",
+   "time": "07:57",
+   "game": "GTA 6",
+   "type": "Other",
+   "live": true,
+   "views": 0,
+   "link": "https://www.tiktok.com/@sambest360/video/7714581774612827412",
+   "kind": "short"
+  },
+  {
+   "comments": 0,
+   "likes": 0,
+   "title": "Lucia held cover in a garage shootout... until she didn't 😬💀 GTA 6 on...",
+   "platform": "TikTok",
+   "date": "2026-12-02",
+   "time": "07:14",
+   "game": "GTA 6",
+   "type": "Other",
+   "live": true,
+   "views": 0,
+   "link": "https://www.tiktok.com/@sambest360/video/7714570623565073682",
+   "kind": "short"
   }
  ],
  "snapshots": [
@@ -2936,19 +2978,21 @@
    "at": "2026-11-23 14:35",
    "ok": false,
    "error": "-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp",
-   "attempted": "2026-12-02 00:12"
+   "attempted": "2026-12-03 05:25"
   },
   "TikTok": {
-   "at": "2026-12-02 00:12",
+   "at": "2026-12-03 05:25",
    "ok": true
   },
   "Twitch": {
-   "at": "2026-12-02 00:12",
+   "at": "2026-12-03 05:25",
    "ok": true
   },
   "Instagram": {
    "at": "2026-12-02 00:12",
-   "ok": true
+   "ok": false,
+   "error": "no Instagram counts readable anonymously: s-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is",
+   "attempted": "2026-12-03 05:25"
   }
  },
  "live_snapshots": [
@@ -3142,6 +3186,28 @@
     "views": 3236,
     "likes": 186,
     "posts": 48
+   },
+   "Twitch": {
+    "followers": 11,
+    "views": 85,
+    "likes": null,
+    "posts": 36
+   },
+   "Instagram": {
+    "followers": null,
+    "views": null,
+    "likes": 293,
+    "posts": 39
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "asof": "2026-12-03 05:25",
+   "TikTok": {
+    "followers": null,
+    "views": 3237,
+    "likes": 186,
+    "posts": 51
    },
    "Twitch": {
     "followers": 11,
