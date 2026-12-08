@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 16:38",
+ "updated": "2026-12-08 17:08",
  "items": [
   {
    "title": "2024 FC24 clip \"🥶🥶🥶 #fifa #fc24 #cr7\"",
@@ -597,7 +597,7 @@
    "game": "EA FC 26",
    "type": "FC26 match recap",
    "live": true,
-   "views": 2,
+   "views": 3,
    "likes": 3,
    "comments": 0,
    "link": "https://www.tiktok.com/@sambest360/video/7707758624059231509",
@@ -2503,7 +2503,7 @@
    "game": "GTA 6",
    "type": "Other",
    "live": true,
-   "views": 0,
+   "views": 1,
    "link": "https://www.tiktok.com/@sambest360/video/7713720342870494472",
    "kind": "short"
   },
@@ -2978,20 +2978,20 @@
    "at": "2026-11-23 14:35",
    "ok": false,
    "error": "-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp",
-   "attempted": "2026-12-07 16:38"
+   "attempted": "2026-12-08 17:08"
   },
   "TikTok": {
-   "at": "2026-12-07 16:38",
+   "at": "2026-12-08 17:08",
    "ok": true
   },
   "Twitch": {
    "at": "2026-12-05 14:53",
    "ok": false,
    "error": "no output",
-   "attempted": "2026-12-07 16:38"
+   "attempted": "2026-12-08 17:08"
   },
   "Instagram": {
-   "at": "2026-12-07 16:38",
+   "at": "2026-12-08 17:08",
    "ok": true
   }
  },
@@ -3288,6 +3288,22 @@
    "TikTok": {
     "followers": null,
     "views": 3239,
+    "likes": 186,
+    "posts": 51
+   },
+   "Instagram": {
+    "followers": null,
+    "views": null,
+    "likes": 293,
+    "posts": 39
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "asof": "2026-12-08 17:08",
+   "TikTok": {
+    "followers": null,
+    "views": 3241,
     "likes": 186,
     "posts": 51
    },
