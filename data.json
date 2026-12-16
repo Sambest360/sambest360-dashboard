@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 01:59",
+ "updated": "2026-12-16 17:01",
  "items": [
   {
    "title": "2024 FC24 clip \"🥶🥶🥶 #fifa #fc24 #cr7\"",
@@ -2618,6 +2618,20 @@
    "views": 0,
    "link": "https://www.tiktok.com/@sambest360/video/7714570623565073682",
    "kind": "short"
+  },
+  {
+   "comments": null,
+   "likes": null,
+   "title": "Gta 6 stream (0:03:08)",
+   "platform": "Twitch",
+   "date": "2026-12-16",
+   "time": "09:58",
+   "game": "Gta 6",
+   "type": "Stream VOD",
+   "live": true,
+   "views": 0,
+   "link": "https://www.twitch.tv/videos/2960193890",
+   "kind": "vod"
   }
  ],
  "snapshots": [
@@ -2978,20 +2992,18 @@
    "at": "2026-11-23 14:35",
    "ok": false,
    "error": "-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp",
-   "attempted": "2026-12-16 01:59"
+   "attempted": "2026-12-16 17:01"
   },
   "TikTok": {
-   "at": "2026-12-16 01:59",
+   "at": "2026-12-16 17:01",
    "ok": true
   },
   "Twitch": {
-   "at": "2026-12-05 14:53",
-   "ok": false,
-   "error": "no output",
-   "attempted": "2026-12-16 01:59"
+   "at": "2026-12-16 17:01",
+   "ok": true
   },
   "Instagram": {
-   "at": "2026-12-16 01:59",
+   "at": "2026-12-16 17:01",
    "ok": true
   }
  },
@@ -3412,7 +3424,7 @@
   },
   {
    "date": "2026-12-16",
-   "asof": "2026-12-16 01:59",
+   "asof": "2026-12-16 17:01",
    "TikTok": {
     "followers": null,
     "views": 3244,
@@ -3424,6 +3436,12 @@
     "views": null,
     "likes": 293,
     "posts": 39
+   },
+   "Twitch": {
+    "followers": 11,
+    "views": 87,
+    "likes": null,
+    "posts": 37
    }
   }
  ]
